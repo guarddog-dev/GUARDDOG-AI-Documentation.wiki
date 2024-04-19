@@ -10,7 +10,7 @@ Here we will upload the documentation for our technology and platform.
 ## Requirements:
 1. **Port Mirroring.** This is a key configuration that is needed to allow us to have the visibility needed to provide the assessments and protection desired.
 2. **Network configuration.** The container needs to be deployed on a network that is configured to allow traffic to and from the container out to the internet.
-3. **Firewall ports.** Refer to the firewall_ports.md document for the list of ports allowed through the firewall.
+3. **Firewall ports.** Refer to the [firewall_ports.md](https://github.com/guarddog-dev/GUARDDOG-AI-Documentation/files/15044633/firewall_ports.md) document for the list of ports allowed through the firewall.
 4. **Docker.** At least Docker version 23.x must be installed on the system where the container is to be deployed.
 5. **License.** Every container uses a unique, non-transferrable license that is to be requested by contacting us. Follow the process below.
 6. **Host network interfaces:** The container is prepared to work with the network interfaces presented to the host. Have those configured with IP, Subnet, Gateway, VLAN, and DNS before running the container.
@@ -30,4 +30,4 @@ Here we will upload the documentation for our technology and platform.
 4. Use the license as stated in the deployment guide to start the container.
 5. Once the container is fully started, and given all the requirements have been met, please allow for 1h - 2h for the container to fully update. Once done it will automatically start learning and assessing the network to discover digital assets.
 6. Once those digital assets are identified then it will automatically proceed to identify vulnerabilities.
-[firewall_ports.md](https://github.com/guarddog-dev/GUARDDOG-AI-Documentation/files/15044633/firewall_ports.md)
+
